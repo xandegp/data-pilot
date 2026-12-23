@@ -1,0 +1,13 @@
+[project]
+name = "datapilot"
+version = "0.1.0"
+description = "Painel de vendas com chat de IA que consulta métricas em Python"
+readme = "README.md"
+dependencies = [
+    "openrouter >= 1.0.3",
+    "pandas >= 3.0.3",
+    "pandas-stubs >= 3.0.3.260530",
+    "plotly >= 6.9.0",
+    "python-dotenv",
+    "streamlit >= 1.59.2",
+]
